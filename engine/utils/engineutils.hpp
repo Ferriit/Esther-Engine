@@ -6,3 +6,8 @@ struct ShaderProgram {
     GLuint FragmentShader;
     GLuint Program;
 };
+
+struct MeshBuffer {
+    GLuint Data;
+    GLuint Buffer;
+};
